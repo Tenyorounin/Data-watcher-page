@@ -99,7 +99,7 @@
     "location": "IAA Montreal West QC-V.G.A",
     "location_name": "IAA Montreal West QC",
     "branding": "V.G.A",
-    "high_pre_bid": "",
+    "high_pre_bid": "1,550.00",
     "buy_now": "",
     "engine": "Electric Montreal West",
     "fuel_type": "",
@@ -109,7 +109,7 @@
     "damage_estimate": "16,897.49",
     "parse_issue": false,
     "parse_issue_reason": "",
-    "raw_text": "2023 POLESTAR 2 LONG RANGE DUAL MOTOR/LONG RANGE DUAL MOTOR PLUS VIN #: YSMED3KA4PL****** Stock #: 12724806X Right Front, Suspension Damage Estimate: $16,897.49 121774 Km Transmission: Auto Starts Engine: Electric Montreal West Lane: 2 Run: 51 Location: IAA Montreal West QC-V.G.A Mon, Jan 04, 09:00 AM EST Prebid available"
+    "raw_text": "2023 POLESTAR 2 LONG RANGE DUAL MOTOR/LONG RANGE DUAL MOTOR PLUS VIN #: YSMED3KA4PL****** Stock #: 12724806X Right Front, Suspension Damage Estimate: $16,897.49 121774 Km Transmission: Auto Starts Engine: Electric Montreal West Lane: 2 Run: 51 Location: IAA Montreal West QC-V.G.A Mon, Jan 04, 09:00 AM EST High Pre-Bid: $1,550.00 Prebid available"
   },
   {
     "search_term": "Lightning",
@@ -155,7 +155,7 @@
     "location": "IAA Toronto West AB-SALVAGE",
     "location_name": "IAA Toronto West AB",
     "branding": "SALVAGE",
-    "high_pre_bid": "",
+    "high_pre_bid": "2,100.00",
     "buy_now": "",
     "engine": "Electric Toronto West",
     "fuel_type": "",
@@ -165,7 +165,7 @@
     "damage_estimate": "102,637.60",
     "parse_issue": false,
     "parse_issue_reason": "",
-    "raw_text": "2026 KIA EV9 LAND VIN #: KNDAFFS54T6****** Stock #: 12757224 Front, Rear Damage Estimate: $102,637.60 Unknown Transmission: Auto Starts Engine: Electric Toronto West Lane: 3 Run: 65 Location: IAA Toronto West AB-SALVAGE Mon, Jan 04, 09:00 AM EST Prebid available"
+    "raw_text": "2026 KIA EV9 LAND VIN #: KNDAFFS54T6****** Stock #: 12757224 Front, Rear Damage Estimate: $102,637.60 Unknown Transmission: Auto Starts Engine: Electric Toronto West Lane: 3 Run: 65 Location: IAA Toronto West AB-SALVAGE Mon, Jan 04, 09:00 AM EST High Pre-Bid: $2,100.00 Prebid available"
   },
   {
     "search_term": "Ev9",
@@ -183,7 +183,7 @@
     "location": "IAA Toronto West ON-SALVAGE",
     "location_name": "IAA Toronto West ON",
     "branding": "SALVAGE",
-    "high_pre_bid": "",
+    "high_pre_bid": "16,000.00",
     "buy_now": "",
     "engine": "Electric Toronto West",
     "fuel_type": "",
@@ -193,35 +193,7 @@
     "damage_estimate": "43,170.46",
     "parse_issue": false,
     "parse_issue_reason": "",
-    "raw_text": "2024 KIA EV9 LAND W/GT-LINE VIN #: KNDAEFS55R6****** Stock #: 12750244 Front, Hail Damage Estimate: $43,170.46 44453 Km Transmission: Auto RunAndDrive Engine: Electric Toronto West Lane: 3 Run: 102 Location: IAA Toronto West ON-SALVAGE Tue, Jan 05, 09:00 AM EST Prebid available"
-  },
-  {
-    "search_term": "ev6",
-    "result_page": 1,
-    "detail_page": "https://ca.iaai.com/vehicle-details/3196465",
-    "image_page": "",
-    "title": "2025 KIA EV6 WIND RWD",
-    "vin": "5XYC34JAXSG******",
-    "stock_number": "12707463X",
-    "sale_datetime": "Tue, Jan 05, 09:00 AM EST",
-    "closing_date": "",
-    "city": "Montreal East",
-    "lane": "1",
-    "run": "13",
-    "location": "IAA Montreal Laval QC-IRRECUPERABLE",
-    "location_name": "IAA Montreal Laval QC",
-    "branding": "IRRECUPERABLE",
-    "high_pre_bid": "",
-    "buy_now": "",
-    "engine": "Electric Montreal East",
-    "fuel_type": "",
-    "cylinders": "",
-    "functional_status": "Stationary",
-    "odometer_km": "",
-    "damage_estimate": "",
-    "parse_issue": false,
-    "parse_issue_reason": "",
-    "raw_text": "2025 KIA EV6 WIND RWD VIN #: 5XYC34JAXSG****** Stock #: 12707463X Front, Left Side Unknown Transmission: Auto Stationary Engine: Electric Montreal East Lane: 1 Run: 13 Location: IAA Montreal Laval QC-IRRECUPERABLE Tue, Jan 05, 09:00 AM EST Prebid available"
+    "raw_text": "2024 KIA EV9 LAND W/GT-LINE VIN #: KNDAEFS55R6****** Stock #: 12750244 Front, Hail Damage Estimate: $43,170.46 44453 Km Transmission: Auto RunAndDrive Engine: Electric Toronto West Lane: 3 Run: 102 Location: IAA Toronto West ON-SALVAGE Tue, Jan 05, 09:00 AM EST High Pre-Bid: $16,000.00 Prebid available"
   },
   {
     "search_term": "ev6",
@@ -254,6 +226,34 @@
   {
     "search_term": "ev6",
     "result_page": 1,
+    "detail_page": "https://ca.iaai.com/vehicle-details/3196465",
+    "image_page": "",
+    "title": "2025 KIA EV6 WIND RWD",
+    "vin": "5XYC34JAXSG******",
+    "stock_number": "12707463X",
+    "sale_datetime": "Tue, Jan 05, 09:00 AM EST",
+    "closing_date": "",
+    "city": "Montreal East",
+    "lane": "1",
+    "run": "13",
+    "location": "IAA Montreal Laval QC-IRRECUPERABLE",
+    "location_name": "IAA Montreal Laval QC",
+    "branding": "IRRECUPERABLE",
+    "high_pre_bid": "",
+    "buy_now": "",
+    "engine": "Electric Montreal East",
+    "fuel_type": "",
+    "cylinders": "",
+    "functional_status": "Stationary",
+    "odometer_km": "",
+    "damage_estimate": "",
+    "parse_issue": false,
+    "parse_issue_reason": "",
+    "raw_text": "2025 KIA EV6 WIND RWD VIN #: 5XYC34JAXSG****** Stock #: 12707463X Front, Left Side Unknown Transmission: Auto Stationary Engine: Electric Montreal East Lane: 1 Run: 13 Location: IAA Montreal Laval QC-IRRECUPERABLE Tue, Jan 05, 09:00 AM EST Prebid available"
+  },
+  {
+    "search_term": "ev6",
+    "result_page": 1,
     "detail_page": "https://ca.iaai.com/vehicle-details/3176749",
     "image_page": "",
     "title": "2023 KIA EV6 LONG RANGE W/GT-LINE PKG 1/LONG RANGE W/GT-LINE PKG 2",
@@ -267,7 +267,7 @@
     "location": "IAA London ON-SALVAGE",
     "location_name": "IAA London ON",
     "branding": "SALVAGE",
-    "high_pre_bid": "",
+    "high_pre_bid": "6,100.00",
     "buy_now": "",
     "engine": "Electric London",
     "fuel_type": "",
@@ -277,7 +277,7 @@
     "damage_estimate": "26,068.99",
     "parse_issue": false,
     "parse_issue_reason": "",
-    "raw_text": "2023 KIA EV6 LONG RANGE W/GT-LINE PKG 1/LONG RANGE W/GT-LINE PKG 2 VIN #: KNDC4DLC7P5****** Stock #: 12765992 Front, Right Side Damage Estimate: $26,068.99 123005 Km Transmission: Auto Starts Engine: Electric London Lane: 1 Run: 66 Location: IAA London ON-SALVAGE Mon, Jan 11, 09:00 AM EST Prebid available"
+    "raw_text": "2023 KIA EV6 LONG RANGE W/GT-LINE PKG 1/LONG RANGE W/GT-LINE PKG 2 VIN #: KNDC4DLC7P5****** Stock #: 12765992 Front, Right Side Damage Estimate: $26,068.99 123005 Km Transmission: Auto Starts Engine: Electric London Lane: 1 Run: 66 Location: IAA London ON-SALVAGE Mon, Jan 11, 09:00 AM EST High Pre-Bid: $6,100.00 Prebid available"
   },
   {
     "search_term": "ev",
@@ -827,7 +827,7 @@
     "location": "IAA London ON-SALVAGE",
     "location_name": "IAA London ON",
     "branding": "SALVAGE",
-    "high_pre_bid": "16,200.00",
+    "high_pre_bid": "17,000.00",
     "buy_now": "",
     "engine": "Electric London",
     "fuel_type": "",
@@ -837,7 +837,7 @@
     "damage_estimate": "42,499.98",
     "parse_issue": false,
     "parse_issue_reason": "",
-    "raw_text": "2025 CADILLAC OPTIQ SPORT 1 AWD VIN #: 3GYK3EMR8SS****** Stock #: 12636469 Left Side Damage Estimate: $42,499.98 21851 Km Transmission: Auto Stationary Engine: Electric London Lane: 1 Run: 74 Location: IAA London ON-SALVAGE Fri, Jan 08, 09:00 AM EST High Pre-Bid: $16,200.00 Prebid available"
+    "raw_text": "2025 CADILLAC OPTIQ SPORT 1 AWD VIN #: 3GYK3EMR8SS****** Stock #: 12636469 Left Side Damage Estimate: $42,499.98 21851 Km Transmission: Auto Stationary Engine: Electric London Lane: 1 Run: 74 Location: IAA London ON-SALVAGE Fri, Jan 08, 09:00 AM EST High Pre-Bid: $17,000.00 Prebid available"
   },
   {
     "search_term": "gv70",
@@ -995,7 +995,7 @@
     "location": "IAA Toronto ON-NOT BRANDED",
     "location_name": "IAA Toronto ON",
     "branding": "NOT BRANDED",
-    "high_pre_bid": "4,100.00",
+    "high_pre_bid": "4,600.00",
     "buy_now": "",
     "engine": "3.0L V-6 DI, DOHC, VVT, supercharger, premium , 34 Toronto (Oshawa)",
     "fuel_type": "",
@@ -1005,7 +1005,7 @@
     "damage_estimate": "16,304.17",
     "parse_issue": false,
     "parse_issue_reason": "",
-    "raw_text": "2018 JAGUAR F-PACE 35T R-SPORT VIN #: SADCL2EV0JA****** Stock #: 12773072 Front, Left Side Damage Estimate: $16,304.17 148543 Km Transmission: Auto RunAndDrive Engine: 3.0L V-6 DI, DOHC, VVT, supercharger, premium , 34 Toronto (Oshawa) Lane: 4 Run: 7 Location: IAA Toronto ON-NOT BRANDED Mon, Jan 04, 09:00 AM EST High Pre-Bid: $4,100.00 Prebid available"
+    "raw_text": "2018 JAGUAR F-PACE 35T R-SPORT VIN #: SADCL2EV0JA****** Stock #: 12773072 Front, Left Side Damage Estimate: $16,304.17 148543 Km Transmission: Auto RunAndDrive Engine: 3.0L V-6 DI, DOHC, VVT, supercharger, premium , 34 Toronto (Oshawa) Lane: 4 Run: 7 Location: IAA Toronto ON-NOT BRANDED Mon, Jan 04, 09:00 AM EST High Pre-Bid: $4,600.00 Prebid available"
   },
   {
     "search_term": "i-pace",
